@@ -49,11 +49,11 @@ putting mechanical force into the system
 |-----|----------|-----------------|
 |1|Iron|Main Frame|
 |2|Chain|Power Transmission|
-|3|sprockePower |Transmission|
+|3|sprockePower |Power Transmission|
 |4|Plummer block|Support for rotating shaft|
 |5|Motor|Rotation of the shaft in electrically operated Can Crusher|
 |6|Arduino Board|Main Circut|
-|7|RElay|Start and stop a motor, and provide overload protection|
+|7|Relay|Start and stop a motor, and provide overload protection|
 |8|Led|For indication|
 [source](FABRICATION-OF-AN-ALUMINIUM-CAN-CRUSHER-MACHINE.pdf)
 
