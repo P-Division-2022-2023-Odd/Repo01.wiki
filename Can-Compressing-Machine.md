@@ -49,7 +49,7 @@ putting mechanical force into the system
 |-----|----------|-----------------|
 |1|Iron|Main Frame|
 |2|Chain|Power Transmission|
-|3|sprockePower Transmission|
+|3|sprockePower |Transmission|
 |4|Plummer block|Support for rotating shaft|
 |5|Motor|Rotation of the shaft in electrically operated Can Crusher|
 |6|Arduino Board|Main Circut|
